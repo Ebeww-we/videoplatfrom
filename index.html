@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaxFlix Random</title>
+<link rel="stylesheet" href="style.css">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+    <div class="popup-content">
+        <span class="close" id="closeBtn">&times;</span>
+        <video id="popupVideo" controls playsinline></video>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="nav-left">
+        <h2 class="brand">MaxFlix</h2>
+        <nav class="nav-menu">
+            <a href="#">Home</a>
+            <a href="#">Movies</a>
+            <a href="#">Series</a>
+            <a href="#">New & Popular</a>
+        </nav>
+    </div>
+
+    <div class="nav-right">
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search movies...">
+            <i class="fas fa-search"></i>
+        </div>
+        <div class="profile"></div>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>WELCOME TO MaxFLIX</h1>
+        <p class="credit">Design : Feby Auzia Fitrini</p>
+        <p>
+            Nikmati pengalaman streaming terbaik dengan kualitas HD,
+            tampilan premium, dan sensasi seperti bioskop langsung dari rumah.
+        </p>
+
+        <button class="btn primary">▶ Play</button>
+        <button class="btn secondary">More Info</button>
+    </div>
+</section>
+
+<!-- TRENDING -->
+<section class="section">
+    <h2>Trending Now</h2>
+
+    <div class="movie-container">
+
+        <!-- ⬅️ LEFT -->
+        <button class="scroll-btn left" id="scrollLeft">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <!-- MOVIE ROW -->
+        <div class="movie-row" id="movieRow">
+
+            <!-- 🔥 1 -->
+            <div class="card" data-title="harusnya horror">
+                <div class="card-media">
+                    <img src="assets/movie1.jpg">
+                    <video muted loop playsinline>
+                        <source src="assets/trailer1.mp4">
+                    </video>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-meta">
+                            <h4>Harusnya Horror</h4>
+                            <p>⭐ 8.7 • Horror</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 🔥 2 -->
+            <div class="card" data-title="spiderman brand new day">
+                <div class="card-media">
+                    <img src="assets/movie2.jpg">
+                    <video muted loop playsinline>
+                        <source src="assets/trailer2.mp4">
+                    </video>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-meta">
+                            <h4>Spiderman</h4>
+                            <p>⭐ 9.1 • Action</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 🔥 3 -->
+            <div class="card" data-title="agak laen 2">
+                <div class="card-media">
+                    <img src="assets/movie3.jpg">
+                    <video muted loop playsinline>
+                        <source src="assets/trailer3.mp4">
+                    </video>
+                    <div class="card-overlay">
+                        <button class="play-btn">▶</button>
+                        <div class="card-meta">
+                            <h4>Agak Laen 2</h4>
+                            <p>⭐ 8.5 • Comedy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 🎬 TANPA TRAILER -->
+            <div class="card" data-title="movie 4"><div class="card-media"><img src="assets/movie4.jpg"></div></div>
+            <div class="card" data-title="movie 5"><div class="card-media"><img src="assets/movie5.jpg"></div></div>
+            <div class="card" data-title="movie 6"><div class="card-media"><img src="assets/movie6.jpg"></div></div>
+            <div class="card" data-title="movie 7"><div class="card-media"><img src="assets/movie7.jpg"></div></div>
+            <div class="card" data-title="movie 8"><div class="card-media"><img src="assets/movie8.jpg"></div></div>
+            <div class="card" data-title="movie 9"><div class="card-media"><img src="assets/movie9.jpg"></div></div>
+            <div class="card" data-title="movie 10"><div class="card-media"><img src="assets/movie10.jpg"></div></div>
+
+        </div>
+
+        <!-- ➡️ RIGHT -->
+        <button class="scroll-btn right" id="scrollRight">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2026 MyFlix • Premium UI</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
